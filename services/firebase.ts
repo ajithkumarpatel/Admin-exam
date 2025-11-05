@@ -27,9 +27,9 @@ import type { ParsedAnswer } from '../lib/utils';
 
 
 // Your web app's Firebase configuration
-// IMPORTANT: The 'auth/invalid-credential' error means the details below
-// do not match your Firebase project. Please double-check every value
-// carefully in your Firebase project settings.
+// NOTE FOR DEPLOYMENT: For a real deployment on Vercel, these keys should be
+// stored in Environment Variables, not hardcoded. This setup is for this specific
+// development environment to function correctly.
 const firebaseConfig = {
   apiKey: "AIzaSyCm1LK3KjBhiBxK_F07LsWnmq_XEFVFUN0",
   authDomain: "myapp-b5911.firebaseapp.com",
