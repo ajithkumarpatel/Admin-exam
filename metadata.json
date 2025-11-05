@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Admin Panel for Online Exam Management",
+  "description": "A comprehensive admin panel to manage online exams, including exam creation, question management with manual and Excel upload options, and detailed result analysis. Built with React and Firebase.",
+  "requestFramePermissions": []
+}
